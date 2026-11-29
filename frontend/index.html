@@ -1,96 +1,74 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="铃铛师兄大模型 - 专注于人工智能和大模型技术的专业博客平台。分享最新的AI技术动态、大模型应用实践、机器学习算法解析以及行业前沿见解。涵盖大语言模型(LLM)、生成式AI、自然语言处理(NLP)、计算机视觉、深度学习等领域。" />
-    <meta name="keywords" content="铃铛师兄,大模型,AI技术,人工智能,机器学习,深度学习,自然语言处理,生成式AI,大语言模型,LLM,NLP,计算机视觉,技术博客,AI应用" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f8fc" />
     <meta name="baidu-site-verification" content="codeva-ImVh7s3TKo" />
-    <title>铃铛师兄大模型 - AI技术博客</title>
-    <style>
-      /* 隐藏静态内容，避免闪烁，但保留给搜索引擎 */
-      .seo-content {
-        display: none !important;
-      }
-      /* Loading 状态 */
-      #root:empty::before {
-        content: '加载中...';
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 100vh;
-        font-size: 1.2rem;
-        color: #667eea;
-      }
-    </style>
+    <title>铃铛师兄 · Agent 开发与大模型应用开发一对一求职辅导</title>
+    <meta name="description" content="我是铃铛师兄，985 高校人工智能专业毕业，在大厂做 Agent 开发。为留学生、国内在校生和工作五年以内的社招同学提供一对一求职辅导，涵盖学习计划、业务项目复现、简历修改和模拟面试。" />
+    <link rel="canonical" href="https://lingdangai.cn/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://lingdangai.cn/" />
+    <meta property="og:title" content="铃铛师兄 · 大模型开发一对一求职辅导" />
+    <meta property="og:description" content="准备 Agent 开发或大模型应用开发岗？看看我怎样陪你定计划、拆项目、改简历和做模拟面试。" />
+    <meta property="og:image" content="https://lingdangai.cn/career/share.jpg" />
+    <meta property="og:image:alt" content="铃铛师兄的大模型开发一对一求职辅导介绍" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/styles/career.css" />
   </head>
   <body>
-    <noscript>
-      <p style="padding: 2rem; text-align: center; background: #f0f0f0;">
-        本站需要启用 JavaScript 才能完整浏览文章内容。
-      </p>
-    </noscript>
-    <div id="root">
-      <!-- 静态兜底内容 - 确保搜索引擎首次抓取就能获取到文字 -->
-      <div class="app seo-content">
-        <!-- 顶部导航栏 -->
-        <header class="header">
-          <div class="container">
-            <h1 class="logo">🔔 铃铛师兄大模型</h1>
-            <nav class="nav">
-              <a href="#">首页</a>
-              <a href="#about">关于</a>
-            </nav>
-          </div>
-        </header>
-
-        <!-- 主要内容区 -->
-        <main class="main">
-          <div class="container">
-            <!-- 静态介绍区域 - SEO友好 -->
-            <section class="intro-section">
-              <h2>关于铃铛师兄大模型</h2>
-              <div class="intro-content">
-                <p>
-                  <strong>铃铛师兄大模型</strong>是一个专注于人工智能和大模型技术的专业博客平台。
-                  我们致力于分享最新的AI技术动态、大模型应用实践、机器学习算法解析以及行业前沿见解。
-                </p>
-                <p>
-                  在这里，您可以找到关于大语言模型（LLM）、生成式AI、自然语言处理（NLP）、
-                  计算机视觉、深度学习等领域的深度文章和技术教程。我们不仅关注理论研究，
-                  更注重实际应用和工程实践，帮助开发者更好地理解和应用AI技术。
-                </p>
-                <p>
-                  铃铛师兄大模型博客致力于成为AI技术爱好者和从业者的知识分享平台，
-                  通过高质量的技术内容，推动AI技术在中国的发展和应用。
-                  无论您是AI初学者还是资深工程师，都能在这里找到有价值的内容。
-                </p>
-                <div class="intro-keywords">
-                  <strong>核心关键词：</strong>
-                  <span>大模型、AI技术、人工智能、机器学习、深度学习、自然语言处理、生成式AI、技术博客</span>
-                </div>
-              </div>
-            </section>
-          </div>
-        </main>
-
-        <!-- 页脚 -->
-        <footer class="footer">
-          <div class="container">
-            <p>© 2026 铃铛师兄大模型 | 专注AI技术分享</p>
-            <p>关键词：AI技术、大模型应用、机器学习</p>
-            <p>
-              请小红书搜索：
-              <a href="https://xhslink.com/m/7hzXlmKpfXR" target="_blank" rel="noopener noreferrer">
-                铃铛师兄大模型求职辅导
-              </a>
-              ，获取更多干货
-            </p>
-          </div>
-        </footer>
+    <a class="skip" href="#main">跳到辅导介绍</a>
+    <header class="masthead">
+      <div class="wrap masthead-inner">
+        <a class="brand" href="/" aria-label="铃铛师兄官网首页"><span class="brand-symbol" aria-hidden="true">铃</span><span>铃铛师兄</span></a>
+        <nav aria-label="官网导航"><a href="#coaching">辅导内容</a><a href="#contact">联系我</a></nav>
       </div>
-    </div>
-    <script type="module" src="/src/main.jsx"></script>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="discipline"><span aria-hidden="true"></span>Agent 开发 · 大模型应用开发</p>
+          <h1 id="hero-title">大模型开发<br /><em>一对一求职辅导</em></h1>
+          <p class="intro">我是<strong>铃铛师兄</strong>，985 高校人工智能专业毕业，现在在大厂做 Agent 开发。我带你从目标岗位出发，定学习计划、动手做业务项目，再把项目写进简历，练到面试时能讲清楚。</p>
+          <p class="audience">适合准备回国求职的留学生、国内在校生，以及工作五年以内的社招同学。</p>
+          <div class="actions"><a class="button primary" href="https://xhslink.com/m/7hzXlmKpfXR">去小红书私信我</a><a class="text-link" href="https://xhslink.cn/o/4lOARl5xLGt">读辅导说明笔记</a></div>
+          <p class="small-note">登录小红书后，在我的个人主页点「发私信」。</p>
+        </div>
+        <figure class="profile-figure">
+          <div class="profile-mat">
+            <a href="https://xhslink.com/m/7hzXlmKpfXR" class="portrait" aria-label="打开铃铛师兄的小红书主页">
+              <img src="/career/avatar.webp" alt="铃铛师兄在小红书使用的头像" width="540" height="540" fetchpriority="high" />
+              <span class="portrait-caption"><b>铃铛师兄</b><span>Agent 开发工程师</span></span>
+            </a>
+          </div>
+        </figure>
+      </section>
+      <section class="coaching" id="coaching" aria-labelledby="coaching-title">
+        <div class="wrap coaching-grid">
+          <div class="section-intro"><p class="eyebrow">辅导内容</p><h2 id="coaching-title">从选岗位，<br />到练面试。</h2><p>这是按个人目标安排的一对一付费辅导。你可以先看我写的笔记，了解我的带教方式。</p><a class="text-link" href="https://xhslink.cn/o/4lOARl5xLGt">我怎么带学员做项目</a></div>
+          <dl class="services">
+            <div><dt>学习计划与资料</dt><dd>一起看你想投的岗位和招聘要求，盘点已有的编程、项目经验，确定先补哪一块，再为每个阶段选学习资料。</dd></div>
+            <div><dt>业务项目拆解与复现</dt><dd>从一个具体业务问题入手，拆清输入、输出和模块，再动手复现核心流程。以 Agent 项目为例，我们会讨论工具调用失败后如何重试、怎样验证结果。</dd></div>
+            <div><dt>简历修改</dt><dd>逐段梳理你实际做过的工作，把项目背景、个人贡献和验证结果写清楚，并为简历里提到的技术选择准备解释。</dd></div>
+            <div><dt>模拟面试与复盘</dt><dd>围绕目标岗位做模拟面试，从项目介绍追问到实现细节。结束后一起复盘，找出需要补知识、补实验或重新组织表达的地方。</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="profile-section wrap" aria-labelledby="profile-title">
+        <div class="profile-description"><p class="eyebrow">小红书主页</p><h2 id="profile-title">在这里找到我</h2><p>我的账号叫「深智大模型(1对1陪跑)」。我在这里写技术拆解和求职笔记，也在这里回复辅导咨询。</p><a class="text-link" href="https://xhslink.com/m/7hzXlmKpfXR">查看小红书主页</a></div>
+        <figure class="profile-proof"><a href="/career/xiaohongshu-profile.webp" aria-label="查看小红书主页截图原图"><img src="/career/xiaohongshu-profile.webp" width="1120" height="445" alt="小红书主页资料截图，显示深智大模型(1对1陪跑)、认证标识和小红书号 852844683" loading="lazy" /></a><figcaption>主页资料截图 · 点击可查看原图</figcaption></figure>
+      </section>
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy"><p class="eyebrow">联系铃铛师兄</p><h2 id="contact-title">聊聊你想投的岗位</h2>
+          <p>在小红书主页点「发私信」，告诉我你的目标岗位、目前的学习或工作经历，以及最想解决的问题。</p>
+          <a class="button light" href="https://xhslink.com/m/7hzXlmKpfXR">打开小红书主页</a>
+          <p class="contact-id">也可在小红书搜索账号 <strong>852844683</strong></p>
+        </div>
+        <figure class="qr"><img src="/career/profile-qr.png" alt="扫描二维码打开铃铛师兄的小红书主页" width="156" height="156" loading="lazy" /><figcaption>手机扫码打开主页</figcaption></figure>
+      </section>
+    </main>
+    <footer class="wrap"><span>深智大模型 · 铃铛师兄</span><div><a href="/blog">技术文章</a><a href="/assistant">AI 学习助手</a></div></footer>
   </body>
 </html>

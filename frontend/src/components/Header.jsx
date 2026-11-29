@@ -1,12 +1,12 @@
-import { Link, NavLink } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 
 function Header({ isAssistant, isStudioActive }) {
   return (
     <header className={`header${isAssistant ? ' header-assistant' : ''}`}>
       <div className="container">
-        <Link to="/" className="logo">🔔 铃铛师兄大模型</Link>
+        <a href="/" className="logo">铃铛师兄</a>
         <nav>
-          <NavLink to="/" end className={({ isActive }) => (isActive ? 'is-active' : '')}>首页</NavLink>
+          <a href="/">官网首页</a>
           <NavLink to="/blog" className={({ isActive }) => (isActive ? 'is-active' : '')}>博客</NavLink>
           <NavLink to="/assistant" className={({ isActive }) => (isActive ? 'is-active' : '')}>AI助手</NavLink>
           <NavLink

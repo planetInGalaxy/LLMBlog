@@ -121,7 +121,7 @@ function BlogListPage() {
           <h1>{q ? '没有找到相关文章' : '暂无文章'}</h1>
           <p>{q ? '换个关键词试试，或清空搜索返回全部文章。' : '这里还没有发布的文章，先去首页看看吧。'}</p>
           <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center' }}>
-            <Link to="/" className="btn btn-primary">返回首页</Link>
+            <a href="/" className="btn btn-primary">返回官网首页</a>
             {q && <button type="button" className="btn" onClick={() => navigate('/blog')}>清空搜索</button>}
           </div>
         </div>

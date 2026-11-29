@@ -2,7 +2,6 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import HomePage from './pages/HomePage';
 import BlogListPage from './pages/BlogListPage';
 import BlogDetailPage from './pages/BlogDetailPage';
 import AssistantPage from './pages/AssistantPage';
@@ -55,7 +54,6 @@ function App() {
       <main className={`main${isAssistant ? ' main-assistant' : ''}`}>
         <div className="container">
           <Routes>
-            <Route path="/" element={<HomePage />} />
             <Route path="/blog" element={<BlogListPage />} />
             <Route path="/blog/:slug" element={<BlogDetailPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
